@@ -1,9 +1,9 @@
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=3500&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hello,+World!;Welcome+to+my+GitHub">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=3500&pause=1000&color=000000&center=true&vCenter=true&width=435&lines=Hello,+World!;Welcome+to+my+GitHub" alt="Typing SVG" />
-  </picture>
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" 
+    srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=3500&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hello%2C+World!;Welcome+to+my+GitHub">
+  <img 
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=3500&pause=1000&color=000000&center=true&vCenter=true&width=435&lines=Hello%2C+World!;Welcome+to+my+GitHub">
+</picture>
 
 
 <p align="center">
