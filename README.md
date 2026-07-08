@@ -84,18 +84,19 @@ Licenses are essential in open-source projects because they define how others ma
 | 7 | 💸 [Customer Expense Churn (Python)](https://github.com/Ashok-777/CustomerExpenseChurn-py) | Python-based churn prediction using data analytics. |
 | 8 | 📈 [Demand Forecasting in Retail](https://github.com/Ashok-777/Demand-Forecasting-in-Retail) | Time-series forecasting for smarter retail decisions. |
 | 9 | 🏳️ [Guess the Country Flag](https://github.com/Ashok-777/Guess-the-Country-Flag-.git) | Fun educational game to identify country flags. |
-|10 | 📚 [Library Management System](https://github.com/Ashok-777/Library-Management-System.git) | System for managing books, users, and transactions efficiently. |
-|11 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
-|12 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
-|13 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
-|14 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
-|15 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
-|16 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
-|17 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
-|18 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
-|19 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
-|20 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
-|21 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
+| 10 | 📚 [Library Management System](https://github.com/Ashok-777/Library-Management-System.git) | System for managing books, users, and transactions efficiently. |
+| 11 | 📡 [Morse Code Translator](https://github.com/Ashok-777/Morse-Code-Translator) | Interactive Morse Code translator with audio, PDF, and WAV export |
+| 12 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
+| 13 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
+| 14 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
+| 15 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
+| 16 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
+| 17 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
+| 18 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
+| 19 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
+| 20 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
+| 21 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
+| 22 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
 
 ---
 
