@@ -88,16 +88,17 @@ Licenses are essential in open-source projects because they define how others ma
 | 11 | 📚 [Library Management System](https://github.com/Ashok-777/Library-Management-System.git) | System for managing books, users, and transactions efficiently. |
 | 12 | 📡 [Morse Code Translator](https://github.com/Ashok-777/Morse-Code-Translator) | Interactive Morse Code translator with audio, PDF, and WAV export. |
 | 13 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
-| 14 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
-| 15 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
-| 16 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
-| 17 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
-| 18 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
-| 19 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
-| 20 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
-| 21 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
-| 22 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
-| 23 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
+| 14 | 🤖 [OmniSight AI](https://github.com/Ashok-777/OmniSight-AI.git) | AI platform for automated data cleaning, visualization, prediction, and Gemini-powered analytics. |
+| 15 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
+| 16 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
+| 17 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
+| 18 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
+| 19 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
+| 20 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
+| 21 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
+| 22 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
+| 23 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
+| 24 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
 
 ## 📝 Note
  
