@@ -71,7 +71,7 @@ Licenses are essential in open-source projects because they define how others ma
 
 ## 🚀 Projects & Synopsis (A–Z Order)
 
- A collection of projects showcasing my skills, learning, and hands-on experience across various technologies and domains.
+A collection of projects showcasing my skills, learning, and hands-on experience across various technologies and domains.
 
 | # | Project | Synopsis |
 |---|---------|----------|
@@ -80,25 +80,26 @@ Licenses are essential in open-source projects because they define how others ma
 | 3 | ⚖️ [BMI Health Balance](https://github.com/Ashok-777/BMI-Health-Balance.git) | Health-focused tool to calculate BMI and analyze body health balance. |
 | 4 | 🧾 [Calculator](https://github.com/Ashok-777/Calculator.git) | Simple and efficient calculator application. |
 | 5 | 🧩 [CAPTCHA Verify](https://github.com/Ashok-777/CAPTCHA-Verify) | Creative automation solution for CAPTCHA verification. |
-| 6 | 📊 [Customer Expense Churn](https://github.com/Ashok-777/CustomerExpenseChurn) | Data-driven insights to predict customer churn behavior. |
-| 7 | 💸 [Customer Expense Churn (Python)](https://github.com/Ashok-777/CustomerExpenseChurn-py) | Python-based churn prediction using data analytics. |
-| 8 | 📈 [Demand Forecasting in Retail](https://github.com/Ashok-777/Demand-Forecasting-in-Retail) | Time-series forecasting for smarter retail decisions. |
-| 9 | 💰 [FinTrack](https://github.com/Ashok-777/FinTrack) | AI-powered personal finance and expense tracker featuring budgeting, analytics, investments, financial goals, and intelligent insights. |
-| 10 | 🏳️ [Guess the Country Flag](https://github.com/Ashok-777/Guess-the-Country-Flag-.git) | Fun educational game to identify country flags. |
-| 11 | 📚 [Library Management System](https://github.com/Ashok-777/LibraryChain.git) | System for managing books, users, and transactions efficiently. |
-| 12 | 📡 [Morse Code Translator](https://github.com/Ashok-777/Morse-Code-Translator) | Interactive Morse Code translator with audio, PDF, and WAV export. |
-| 13 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
-| 14 | 🤖 [OmniSight AI](https://github.com/Ashok-777/OmniSight-AI.git) | AI platform for automated data cleaning, visualization, prediction, and Gemini-powered analytics. |
-| 15 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
-| 16 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
-| 17 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
-| 18 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
-| 19 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
-| 20 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
-| 21 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
-| 22 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
-| 23 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
-| 24 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
+| 6 | 🏥 [CareMedic](https://github.com/Ashok-777/CareMedic.git) | AI-powered hospital management and emergency response platform with patient records, ambulance tracking, and real-time healthcare services. |
+| 7 | 📊 [Customer Expense Churn](https://github.com/Ashok-777/CustomerExpenseChurn) | Data-driven insights to predict customer churn behavior. |
+| 8 | 💸 [Customer Expense Churn (Python)](https://github.com/Ashok-777/CustomerExpenseChurn-py) | Python-based churn prediction using data analytics. |
+| 9 | 📈 [Demand Forecasting in Retail](https://github.com/Ashok-777/Demand-Forecasting-in-Retail) | Time-series forecasting for smarter retail decisions. |
+| 10 | 💰 [FinTrack](https://github.com/Ashok-777/FinTrack) | AI-powered personal finance and expense tracker featuring budgeting, analytics, investments, financial goals, and intelligent insights. |
+| 11 | 🏳️ [Guess the Country Flag](https://github.com/Ashok-777/Guess-the-Country-Flag-.git) | Fun educational game to identify country flags. |
+| 12 | 📚 [Library Management System](https://github.com/Ashok-777/LibraryChain.git) | System for managing books, users, and transactions efficiently. |
+| 13 | 📡 [Morse Code Translator](https://github.com/Ashok-777/Morse-Code-Translator) | Interactive Morse Code translator with audio, PDF, and WAV export. |
+| 14 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
+| 15 | 🤖 [OmniSight AI](https://github.com/Ashok-777/OmniSight-AI.git) | AI platform for automated data cleaning, visualization, prediction, and Gemini-powered analytics. |
+| 16 | 🔐 [Password Generator](https://github.com/Ashok-777/PasswordGenerator) | Secure and user-friendly password generation tool. |
+| 17 | 🎲 [Randoverse1](https://github.com/Ashok-777/Randoverse1.git) | A utility tool for any random occasion. |
+| 18 | 🎮 [Shadow Bounce – Multi World](https://github.com/Ashok-777/ShadowBounce-Game) | Multi-level game showcasing creativity and game design. |
+| 19 | 🤖 [SmartVizAI](https://github.com/Ashok-777/SmartVizAI) | AI-powered visualization tool for actionable insights. |
+| 20 | ✉️ [SMS Spam Detection](https://github.com/Ashok-777/SMS-SpamDetection) | Machine learning solution for detecting spam messages. |
+| 21 | 🎯 [Tic Tac Toe](https://github.com/Ashok-777/TIC-TAC-TOE) | Classic Tic Tac Toe game implementation. |
+| 22 | 🗼 [Tower of Hanoi: The Journey](https://github.com/Ashok-777/Tower-of-Hanoi.git) | Visually rich, full-stack implementation of the Tower of Hanoi puzzle. |
+| 23 | 🧮 [Universal Base Converter](https://github.com/Ashok-777/Universal-Base-Convertor) | Convert numbers across multiple bases with detailed explanations. |
+| 24 | 📝 [What's Next](https://github.com/Ashok-777/What-s-Next.git) | AI-assisted to-do list app to organize daily tasks. |
+| 25 | 🕒 [World Clock](https://github.com/Ashok-777/World-Clock.git) | Displays current time across multiple countries and time zones. |
 
 ## 📝 Note
  
