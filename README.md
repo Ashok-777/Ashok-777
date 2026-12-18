@@ -85,7 +85,7 @@ Licenses are essential in open-source projects because they define how others ma
 | 8 | 📈 [Demand Forecasting in Retail](https://github.com/Ashok-777/Demand-Forecasting-in-Retail) | Time-series forecasting for smarter retail decisions. |
 | 9 | 💰 [FinTrack](https://github.com/Ashok-777/FinTrack) | AI-powered personal finance and expense tracker featuring budgeting, analytics, investments, financial goals, and intelligent insights. |
 | 10 | 🏳️ [Guess the Country Flag](https://github.com/Ashok-777/Guess-the-Country-Flag-.git) | Fun educational game to identify country flags. |
-| 11 | 📚 [Library Management System](https://github.com/Ashok-777/Library-Management-System.git) | System for managing books, users, and transactions efficiently. |
+| 11 | 📚 [Library Management System](https://github.com/Ashok-777/LibraryChain.git) | System for managing books, users, and transactions efficiently. |
 | 12 | 📡 [Morse Code Translator](https://github.com/Ashok-777/Morse-Code-Translator) | Interactive Morse Code translator with audio, PDF, and WAV export. |
 | 13 | 🌐 [Network Performance Monitor](https://github.com/Ashok-777/Network-Performance-Monitor) | Real-time network speed & ping monitoring with live visualizations. |
 | 14 | 🤖 [OmniSight AI](https://github.com/Ashok-777/OmniSight-AI.git) | AI platform for automated data cleaning, visualization, prediction, and Gemini-powered analytics. |
